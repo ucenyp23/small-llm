@@ -7,11 +7,11 @@
 #  Text za znakem # je komentář, program ho ignoruje.
 # =====================================================================
 
-nazev_pokusu = "zaklad"   # pojmenuj pokus (třeba "8-vrstev"), objeví se ve výsledcích
+nazev_pokusu = "pokus-3"   # pojmenuj pokus (třeba "8-vrstev"), objeví se ve výsledcích
 
 [data]
-soubor = "data/bila_velryba.txt"  # textový soubor (UTF-8), nebo složka s .txt soubory
-validace = 0.1                    # podíl textu (od konce), na kterém se model netrénuje, jen se na něm měří
+soubor = "data/bila_velryba_upravena.txt"  # textový soubor (UTF-8), nebo složka s .txt soubory
+validace = 0.1                             # podíl textu (od konce), na kterém se model netrénuje, jen se na něm měří
 
 [tokenizer]
 druh = "bpe"        # "bpe" = kousky slov, "znaky" = po jednotlivých písmenech
@@ -25,8 +25,8 @@ kontext = 64        # kolik tokenů dozadu model vidí, když hádá další
 dropout = 0.1       # náhodné vypínání neuronů proti učení nazpaměť (0 až 0.5)
 
 [trenink]
-epochy = 10         # kolikrát model projde celý trénovací text
-max_minut = 20      # pojistka: trénink se zkrátí, aby skončil do tolika minut (0 = bez limitu)
+epochy = 50         # kolikrát model projde celý trénovací text
+max_minut = 0       # pojistka: trénink se zkrátí, aby skončil do tolika minut (0 = bez limitu)
 davka = 32          # batch: kolik úseků textu se zpracuje v jednom kroku
 uceni = 0.002       # learning rate: jak velké kroky dělá optimalizátor
 seed = 42           # stejný seed = stejný výsledek; jiný seed ukáže, kolik dělá náhoda

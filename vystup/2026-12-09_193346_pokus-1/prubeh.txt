@@ -1,0 +1,175 @@
+Pokus „pokus-1“, 09. 12. 2026 19:33
+bila_velryba_upravena.txt; BPE, slovník 3000 tokenů; {'vrstvy': 4, 'hlavy': 4, 'sirka': 128, 'kontext': 64, 'dropout': 0.1}; {'epochy': 30.0, 'max_minut': 0.0, 'davka': 32, 'uceni': 0.002, 'seed': 42}; 1,19 mil. parametrů
+
+
+  ✔ Před tréninkem │ validace loss 8,05 │ BPC 3,808  ★ nejlepší, uloženo
+     Kapitán Achabberlidilibýem). tuku těchčkyštždycemblí záz dvou žalu protože vyk vykstou jméovacela bílélyšel napo dát poněvadž abysvěttalděli jezenechbuz dů dlouníhostvohý pybuje ho prostočný síšti Něská kterou os prav
+
+Trénuji… (přerušit jde klávesami Ctrl+C, nejlepší model zůstane uložený)
+  Jedna epocha potrvá asi 0:18, celý trénink asi 9:01 → hotovo kolem 19:42.
+
+  ✔ Epocha 1/30 (0:17) │ trénink loss 7,05 │ validace loss 6,34 │ BPC 3,000  ★ nejlepší, uloženo
+     Kapitán Achab seli nabýem, tuku, aby.“
+     VNrt, protože právě se to musí jejich je bílélyšel, dát poněvadž aby u nesmída má sehlé, dal když se je tomtozo hoen a ušti, aby kterou se jsem, kdyby se se daleko, kdežto mu
+
+  ✔ Epocha 2/30 (0:17) │ trénink loss 6,05 │ validace loss 5,78 │ BPC 2,733  ★ nejlepší, uloženo
+     Kapitán Achab,li se se, „Po těch tak.“
+     Vurdil, protože ji, to, řekl je to jde o nidal, u tědanu se svět, povístali, které ho hos a ušti, že sem se jsem se, Nrývi, kdežto světlavil se k sobě. Ičky. Když se to jistě
+
+  ✔ Epocha 3/30 (0:17) │ trénink loss 5,62 │ validace loss 5,51 │ BPC 2,607  ★ nejlepší, uloženo
+     Kapitán Achab, až se se puhy tuku, aby ses, kde se to, jak ji vykrazalovač bílémivrý drána, kterou má nahlémnetou se říkámován ho poklidně.
+     „Pře jsem se, Nrývce, kdežto svět čevil se kruh?“
+     C. Když se to jistě nelu
+
+  ✔ Epocha 4/30 (0:17) │ trénink loss 5,36 │ validace loss 5,35 │ BPC 2,533  ★ nejlepší, uloženo
+     Kapitán Achab,li se se tím, co nic tak, že neblížila to, protože ji vykrazalovadlitný pohled za svém a ušlení má se naznačuje, nechávají pysk ho, a ujištěmi sem; jsem se, pocházeje, že mu čelem, že s ním a já. Když
+
+  ✔ Epocha 5/30 (0:17) │ trénink loss 5,18 │ validace loss 5,22 │ BPC 2,471  ★ nejlepší, uloženo
+     Kapitán Achab,li se na přídi, že se tak plula, kde se to, protože ji vykrazalovadli a šíleného srdce, aby uměte naloženým důkladu.
+     Všechny ho hostinská síly záznivěřilo a větrem, daleko, kdežto mu zřevil, že s předsta
+
+  ✔ Epocha 6/30 (0:13) │ trénink loss 5,02 │ validace loss 5,13 │ BPC 2,426  ★ nejlepší, uloženo
+     Kapitán Achab, když se na přídi, na těch nebezpečí, a neřekají-li se jisté míru, a pohroutili dát drát vedle sebe. A že když jsem jinak mocné pyrami host a ujistorak. Pody, pocházející, že mu zřevil, že s ním štíhl
+
+  ✔ Epocha 7/30 (0:13) │ trénink loss 4,91 │ validace loss 5,04 │ BPC 2,386  ★ nejlepší, uloženo
+     Kapitán Achab, až zase se, zvláště na těch nebezpečí, a nedí jako to, protože ji vykrazalovadli a šíleném postavil, ušlení paluby se podobá ještě zvláštnímu.
+     „Ale ho,“ odpověděl Peleg, řekl Achab?“
+     „„Kapitán hostinský
+
+  ✔ Epocha 8/30 (0:15) │ trénink loss 4,80 │ validace loss 4,99 │ BPC 2,361  ★ nejlepší, uloženo
+     Kapitán Achab, až zase se tím, že se tak plula, kde se to viseká. Malovadlice! Vamos mě na podlaze se podobá své zvláštního mocné pysk host a síly, aby už se viděl, kdyby se hostinský daleko, že mu zřevil, že s ním
+
+  ✔ Epocha 9/30 (0:17) │ trénink loss 4,72 │ validace loss 4,94 │ BPC 2,336  ★ nejlepší, uloženo
+     Kapitán Achab, až bude říci, že některé těch nebezpečí, že nedivuhodné, protože ji vykrazení, je to taky. Ať velryba je tě přikosný, že když se říkám, ho budete uvědomovat. Ale jsem tomu, hledíte – Cownnger, Bungw
+
+  ✔ Epocha 10/30 (0:17) │ trénink loss 4,64 │ validace loss 4,90 │ BPC 2,317  ★ nejlepší, uloženo
+     Kapitán Achab, když nežijme, že se tak.“
+     Všechny čtyři čluny, protože ji vykračlivě stála bílé posádce zamořeny na palubu a nahlédli. Ale nechávaje se, ho jako malé síle, aby už oslnil. Nezujat jsem mu zřevil, že s
+
+  ✔ Epocha 11/30 (0:17) │ trénink loss 4,56 │ validace loss 4,86 │ BPC 2,300  ★ nejlepší, uloženo
+     Kapitán Achab, když se opemvěl, aby sesl pilněně, měli byste to, že je to všechno v tom okamžiku, uzdaně se podobá své práci, nechávaje se, ho tak nevrštilo se sem, že jsem se pocházeli, kdežto mu Kvíkveg mi teď sko
+
+  ✔ Epocha 12/30 (0:17) │ trénink loss 4,50 │ validace loss 4,82 │ BPC 2,280  ★ nejlepší, uloženo
+     Kapitán Achab, když se několik pustili na těch očí, kde neblížila na přídi, měli napřaženo při bílé velrybě, a poněvadž byl utržený jezeřan, a když se říkám, ho pokoušel z tmavé lhostešné pocházející, kdežto tři če
+
+  ✔ Epocha 13/30 (0:17) │ trénink loss 4,43 │ validace loss 4,81 │ BPC 2,277  ★ nejlepší, uloženo
+     Kapitán Achab, až bude sedí, na těch očí, kde je zatopeni, takže sestou jménem, a taky je bez proslulý, že má nahlédnout zvláštní látky, které ho ho pochází učeného toho podivuhodného, co by se z toho, že se zřetelně
+
+  ✔ Epocha 14/30 (0:17) │ trénink loss 4,37 │ validace loss 4,79 │ BPC 2,267  ★ nejlepší, uloženo
+     Kapitán Achab, až zase zvedl, na těch očí, vzpívala se na přídi, takže sestoupí dolů, a tak stál Achab, aby utal rozkazem na rameni. Ale se Achab a díval ho, a ujistil se sem, hle, poprskije!“
+     „Tak může odesit dobře
+
+  ✔ Epocha 15/30 (0:17) │ trénink loss 4,33 │ validace loss 4,76 │ BPC 2,254  ★ nejlepší, uloženo
+     Kapitán Achab, vydáváme, že některé těch očí, kde je to jako to mozek, myslím, co je trochu bílé; ale co se právě uráží. A přece jen jsem se nechával, že ho budete s ním dalšími lsti. Přistanete-li, že mu zbytecký
+
+  ✔ Epocha 16/30 (0:18) │ trénink loss 4,28 │ validace loss 4,75 │ BPC 2,249  ★ nejlepší, uloženo
+     Kapitán Achab, který se opemul a tak napspívala jakoby, protože ji vykračlivě stává a plula do hostina, a má se podobá své zvláštní závahy, které ho po neměla zmocnila podivuhodné pravdy. Nezilo jsem se zřetelně pozorov
+
+  ✔ Epocha 17/30 (0:18) │ trénink loss 4,24 │ validace loss 4,74 │ BPC 2,244  ★ nejlepší, uloženo
+     Kapitán Achab, když se naskytne příležitost. Odpověděl, to, jak jsem se to, co je to jistě v tomhledy, jak měl jezeřanovu velrybu? Ale když jsem ho ho viděl, co dělámky, jsem sedl, Flasku – Co jsem mu četl, jakmile
+
+  ✔ Epocha 18/30 (0:18) │ trénink loss 4,18 │ validace loss 4,72 │ BPC 2,235  ★ nejlepší, uloženo
+     Kapitán Achab, když se na přídi, na těch očích lodích nestranné, protože ji teď jeden harpunář zůstal stát; jak jsme ho spuštěli, má se na palubě. Ale jak říkám, hochu a usekali jsme už se nyní otázali, daleko sech
+
+  ✔ Epocha 19/30 (0:18) │ trénink loss 4,15 │ validace loss 4,71 │ BPC 2,230  ★ nejlepší, uloženo
+     Kapitán Achab, který se stále pustil na své stopy, a nedíl si, jak byly napřaženy, a taky domotla nadadlo jako světla. Hejte se, hochu a umřelská sem; jsem sedl, hostinský daleko odechovaný obličej.
+     „Potom špatná no
+
+  ✔ Epocha 20/30 (0:18) │ trénink loss 4,10 │ validace loss 4,70 │ BPC 2,225  ★ nejlepší, uloženo
+     Kapitán Achab, který se podíval, na těch očí, a nestranných, protože byly napřazeny, a tak umírány a ušlení a pravdivé. Ale nechávám se, ho, a utopini sem; jsem přece jen ne, jak říkám, že mě může odešel. I já jsem
+
+  ✔ Epocha 21/30 (0:18) │ trénink loss 4,08 │ validace loss 4,70 │ BPC 2,222  ★ nejlepší, uloženo
+     Kapitán Achab, až zase zvedl, na těch očí, kde je za ním řítížena.
+     „Cos je to taky je hotka,“ řekl jezeřan, „jak se říkám, hochu a s ním chcete sem. Pos větším vykonámcechtil zřetele, jakmile jsme se ztrápil, jakmile
+
+  ✔ Epocha 22/30 (0:17) │ trénink loss 4,04 │ validace loss 4,68 │ BPC 2,216  ★ nejlepší, uloženo
+     Kapitán Achab, který se nachtil na těch zkušenostech shromážděných, byly napřazeny, a taky v svém o sobě, že má jistě prorok. Ale jak je to tak hotována.
+     Konec se tedy do svého lůžka – Co jsem mu viděl večera? Prav
+
+  ✔ Epocha 23/30 (0:17) │ trénink loss 4,01 │ validace loss 4,67 │ BPC 2,211  ★ nejlepší, uloženo
+     Kapitán Achab, když se stále pustil na své kajuty, vzpínalo to, protože ji vykračovala, dříve nenašel do kajuty, aby utal loď a začal jsem se dal jinak.
+     „Spíš, uf, Kvíkvegu,“ zvolal jsem, „opak – Co jsem mu zbyte,
+
+  ✔ Epocha 24/30 (0:17) │ trénink loss 3,99 │ validace loss 4,67 │ BPC 2,209  ★ nejlepší, uloženo
+     Kapitán Achab, když se na přídi člunu na těch lodích, a ne snad proto to bylo, že se to zdálo, že to jistě byla opět pozorovat, jak se jezero plula. Ale jak říkám, hochu, ujisté míry se pronásledovali. Neznám se, že
+
+  ✔ Epocha 25/30 (0:17) │ trénink loss 3,96 │ validace loss 4,66 │ BPC 2,206  ★ nejlepší, uloženo
+     Kapitán Achab, když se opemkoul a tak.“
+     „Toto to bylo, to bláhový, pane,“ řekl jsem, „asvětli byste si, že jsi povídal.
+     „Spíš, hoši, kuchaři!“
+     „Kdy jsem se, jak to jsem mu zbylil, pane, že jsem já jsem připadl, rozu
+
+  ✔ Epocha 26/30 (0:17) │ trénink loss 3,94 │ validace loss 4,66 │ BPC 2,203  ★ nejlepší, uloženo
+     Kapitán Achab, když se na přídi, na těch očí, a nestřily milostiv naučení, a to všechno naposled jsem o sobě, jak si člověk prorokl, když se říkám, ho trochu nehnete, aby sem. Pos větším, dalekohled!“
+     Když se Achab
+
+  ✔ Epocha 27/30 (0:18) │ trénink loss 3,92 │ validace loss 4,65 │ BPC 2,202  ★ nejlepší, uloženo
+     Kapitán Achab, když se opemkoušel, aby se vzpívala jakoby, protože ji vykračuje peč a šílená láhev, nesmíte naloženi ještě větší, nechávající se naddadlo a utopisy. Ale jsem se, hledal daleko, že mu zbytek může ode
+
+  ✔ Epocha 28/30 (0:14) │ trénink loss 3,91 │ validace loss 4,65 │ BPC 2,202
+    ↑ Validace je horší než nejlepší → model se možná začíná učit text nazpaměť
+      (přeučení). Uložený zůstává nejlepší model (Epocha 27/30).
+     Kapitán Achab, který se na přídi, na těch zkušený kapitán, kde se to nepoznačil, že musí stáhnout a šílená velryba ho spustí hladina. Proto jsem viděl, když se říkám, ho trochu nedalekojeně oslabují pocházet, kdežto
+
+  ✔ Epocha 29/30 (0:14) │ trénink loss 3,90 │ validace loss 4,65 │ BPC 2,199  ★ nejlepší, uloženo
+     Kapitán Achab, když se na přídi, na těch očí, a nedám jako to moje. Ale to musíš nedovedl šílený. Ať už uráží svou pravou, povídání se říkám, hochu a usedl se sem; jsem sám, poklamcechtil jsem se za k sobě. Ale já
+
+  ✔ Epocha 30/30 (0:14) │ trénink loss 3,89 │ validace loss 4,65 │ BPC 2,201
+    ↑ pořád horší než nejlepší (Epocha 29/30)
+     Kapitán Achab, když se na přídi, na těch očí, a ne pilách, jak byly napjaty, a to samí skvělé zuby, a má se na něho. Ale moc je to tak hotována zkoumována, ale jen se, dalekohled z očí, aby se odešel. Konečně zpíral
+
+==============================================================================
+  Hotovo za 8:39. Nejlepší model: Epocha 29/30, BPC 2,199
+==============================================================================
+
+Průběh na validačním textu (BPC = bity na znak, nižší je lepší):
+    start ████████████████████████████████████████ 3,808
+    ep. 1 ████████████████████████████████         3,000
+    ep. 2 █████████████████████████████            2,733
+    ep. 3 ███████████████████████████              2,607
+    ep. 4 ███████████████████████████              2,533
+    ep. 5 ██████████████████████████               2,471
+    ep. 6 █████████████████████████                2,426
+    ep. 7 █████████████████████████                2,386
+    ep. 8 █████████████████████████                2,361
+    ep. 9 █████████████████████████                2,336
+   ep. 10 ████████████████████████                 2,317
+   ep. 11 ████████████████████████                 2,300
+   ep. 12 ████████████████████████                 2,280
+   ep. 13 ████████████████████████                 2,277
+   ep. 14 ████████████████████████                 2,267
+   ep. 15 ████████████████████████                 2,254
+   ep. 16 ████████████████████████                 2,249
+   ep. 17 ████████████████████████                 2,244
+   ep. 18 ███████████████████████                  2,235
+   ep. 19 ███████████████████████                  2,230
+   ep. 20 ███████████████████████                  2,225
+   ep. 21 ███████████████████████                  2,222
+   ep. 22 ███████████████████████                  2,216
+   ep. 23 ███████████████████████                  2,211
+   ep. 24 ███████████████████████                  2,209
+   ep. 25 ███████████████████████                  2,206
+   ep. 26 ███████████████████████                  2,203
+   ep. 27 ███████████████████████                  2,202
+   ep. 28 ███████████████████████                  2,202
+   ep. 29 ███████████████████████                  2,199  ★
+   ep. 30 ███████████████████████                  2,201
+
+Závěrečný test nejlepšího modelu – stejný začátek, různé teploty:
+
+  teplota 0,5:
+     Kapitán Achab, který se naskytne příležitost. Ale to je to tak, že se zdá, že loď s ním dosud nevítala, aby usedl na loďst, a když se polekala po boku, zmocnila se z ní, a po celou horní část těla, aby se k sobě při
+
+  teplota 0,8:
+     Kapitán Achab, když se na přídi, na těch očí, a nedám jako to moje. Ale to musíš nedovedl šílený. Ať už uráží svou pravou, povídání se říkám, hochu a usedl se sem; jsem sám, poklamcechtil jsem se za k sobě. Ale já
+
+  teplota 1,2:
+     Kapitán Achab,li tři dveře, jejich náhlé nebo plující s pryt žaludy, napstoupí dolů, bílé posádce zamo aby utal hlučná loď plující. Ale nechávající své carvy a sílové záznivě oslady. Nez dalekolech očí čelil velký
+
+Tvoje pokusy (celá tabulka: vystup\vysledky.csv), nižší BPC je lepší:
+  pokus                tokenizer  model                param.  epoch   min    BPC
+  zaklad               bpe 3000   4×128 k64         1,19 mil.   10,0   4,5  2,320
+  pokus-1              bpe 3000   4×128 k64         1,19 mil.   30,0   8,7  2,199 ★
+  (Pozor: pokusy s různými daty spolu srovnávat nejdou.)
+
+Model, ukázky a průběh jsou ve složce vystup\2026-12-09_193346_pokus-1

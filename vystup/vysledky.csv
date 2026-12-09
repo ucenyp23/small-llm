@@ -1,2 +1,4 @@
 ﻿spusteno;pokus;data;tokenizer;slovnik;vrstvy;hlavy;sirka;kontext;dropout;epochy;davka;uceni;seed;parametry;minut;nejlepsi;val_bpc;slozka
 2026-12-08 12:05;zaklad;bila_velryba.txt;bpe;3000;4;4;128;64;0,10;10,0;32;0,002;42;1185536;4,5;Epocha 10/10;2,320;2026-12-08_120549_zaklad
+2026-12-09 19:33;pokus-1;bila_velryba_upravena.txt;bpe;3000;4;4;128;64;0,10;30,0;32;0,002;42;1185536;8,7;Epocha 29/30;2,199;2026-12-09_193346_pokus-1
+2026-12-09 19:47;pokus-2;bila_velryba_upravena.txt;bpe;3000;4;4;128;64;0,20;30,0;32;0,002;42;1185536;8,7;Epocha 30/30;2,217;2026-12-09_194725_pokus-2
